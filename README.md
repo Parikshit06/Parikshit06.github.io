@@ -8,6 +8,6 @@ Looking for a data engineering, analytics or machine learning internship: full-t
 
 - Email: parikshit.s.2024@computing.smu.edu.sg
 - LinkedIn: https://www.linkedin.com/in/parikshit-sanganeria
-- Live race forecasting model: https://parikshit06.github.io/f1pred/
+- Resume (PDF): https://parikshit06.github.io/Parikshit_Sanganeria_Resume.pdf
 
 The site is a static React build. Scrolling plays a short film generated with Higgsfield, and the page is laid out over it in chapters.
